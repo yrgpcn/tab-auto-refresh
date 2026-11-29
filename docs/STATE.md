@@ -1,3 +1,5 @@
+> **现行治理更新（v2.5，源提交 736892859afad88fe66d9498af9d857762c61acb）**：单主 Agent 全流程自主交付为默认，按 docs/ROUTING.md 实施；旧版状态及源提交仅作历史。以 GitHub 当前授权为准，不启用自动派发。
+
 > **当前 Project Orchestrator 版本：v2.5**（`manual-pr`，`e753fa739a4b2c8940735c4788518c76625d73b1`）。支持单主 Codex（`agent:codex`）或 Google Antigravity（`agent:antigravity`）+ `max_supported` 并发子 Agent，由 ChatGPT 独立 exact-HEAD 终审；阶段边界：`STAGE_ACCEPTED_READ_ONLY_MANUAL_HANDOFF / AUTONOMOUS_DISPATCH_BLOCKED`（文档/评论不自动派发，未启用自动合并或本地调度器）。以下原有状态与历史记录保持不变，实时任务以 GitHub Issue/PR 为准。
 
 # 项目状态
