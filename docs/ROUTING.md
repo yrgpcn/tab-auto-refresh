@@ -1,3 +1,13 @@
+> **v2.5 单主 Agent 全流程自主交付（默认）**（源提交 736892859afad88fe66d9498af9d857762c61acb）
+>
+> ChatGPT 先核对可信项目状态，一次编排可形成完整成果的全部已授权剩余任务，明确范围、依赖、验收与审批；完整要求存 GitHub Issue/PR，用户仅复制简短入口。未授权 backlog 不自动纳入。
+>
+> 单主 Codex 或 Antigravity 统筹工作包，按实际工具、账号和额度支持的最大有用并发 max_supported 自主分工、隔离工作区、协调依赖；额度不足降低并发，不重复劳动。连续完成开发、适用测试、诊断整改、必要构建/打包、集成、文档及与实现者职责隔离的内部独立复审；普通问题自行整改并定向复测，简单任务如实记录不适用，不伪造正式 Review。
+>
+> 默认不安排阶段性 ChatGPT 审核或逐阶段指令；全部已授权未阻塞任务及内部整改闭环后，一次性回写最新 HEAD、真实证据及残余问题，由 ChatGPT 最终独立终审。重大需求/架构冲突、安全/隐私风险、超授权、权限/费用/生产等保留审批、真实外部或额度阻塞、整改预算耗尽才提前升级；其他安全任务继续。
+>
+> 保留每失败签名默认三轮实质整改预算、低概率非关键问题暂缓、按需 CI/CircleCI、正式独立 Review、exact-HEAD、原生分支保护及用户审批；更严格项目限制优先。下文旧版阶段性审核或可选自主交付表述仅供历史追溯，以本条为准。不启用自动派发、跨机自动执行、自动合并、定时器、通知，不授权部署或扩权。
+
 > **当前有效路由：Project Orchestrator v2.5**（`e753fa739a4b2c8940735c4788518c76625d73b1`）。新任务由 `agent:chat`（ChatGPT）负责规划、边界决策与 exact-HEAD 独立终审；执行由单主 `agent:codex` 或 `agent:antigravity`（`task-lease/v1` 互斥）按 `max_supported` 并发协调隔离子 Agent 完成，并自主整改 Tier 1 普通工程问题（不得自我批准）。已停用的 WorkBuddy 仅保留历史归档；Runner/CI 仅在任务实际使用或门禁需要时验证（Actions 外部阻塞时可评估已授权 CircleCI，不绕过 required checks）。完整要求存 GitHub 仓库、用户仅用简短入口、结果回写仓库；Tier 2 自动合并默认关闭，Tier 3 高风险/生产/权限/数据变更须用户明确授权；当前阶段边界为 `STAGE_ACCEPTED_READ_ONLY_MANUAL_HANDOFF / AUTONOMOUS_DISPATCH_BLOCKED`。
 
 # 状态与 Agent 路由
