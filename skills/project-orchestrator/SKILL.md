@@ -1,3 +1,5 @@
+> **Antigravity 模型分配规范（v1）**：本项目仅在授权的软件开发工作包由 Antigravity 单主执行时，读取并遵循 Project Orchestrator 中央[《Antigravity 模型分配与额度管理规范》](https://github.com/yrgpcn/project-orchestrator/blob/d2c6c5c96da573183dc0948cd441f74ef2e66791/docs/ANTIGRAVITY-MODEL-ROUTING.md)（已审核合并源提交 `d2c6c5c96da573183dc0948cd441f74ef2e66791`）。沿用既有 `manual-pr` 更新机制，不复制全文；项目更严格门禁优先。执行器设置不保证所有子 Agent 的默认模型，按中央规范分配并核实实际模型。无法核实时如实记录。运行中的任务继续按原授权及租约执行，安全交接后才采用；不启动额外任务、不擅自切换正在运行的模型、不触发部署或扩大权限。
+
 > **v2.5 单主 Agent 全流程自主交付（默认）**（源提交 736892859afad88fe66d9498af9d857762c61acb）
 >
 > ChatGPT 先核对可信项目状态，一次编排可形成完整成果的全部已授权剩余任务，明确范围、依赖、验收与审批；完整要求存 GitHub Issue/PR，用户仅复制简短入口。未授权 backlog 不自动纳入。
